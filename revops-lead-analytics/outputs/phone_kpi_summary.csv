@@ -1,0 +1,4 @@
+phone_type,phones,correct_rate,connect_rate
+Mobile,3458,54.4,39.3
+Landline,1860,45.9,35.4
+VOIP,912,25.9,29.1

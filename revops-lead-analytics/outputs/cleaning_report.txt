@@ -1,0 +1,21 @@
+Loaded raw: 2070 rows, 18 columns
+[dedup] removed 70 duplicate lead_id rows -> 2000 unique leads
+[county] normalized casing/whitespace; 106 blank -> 'Unknown'; 105 out-of-market rows flagged
+[status] collapsed 28 raw spellings -> 7 canonical values: ['Appointment Set', 'Dead Lead', 'Follow Up', 'New', 'Not Interested', 'Sold', 'Under Contract']
+[numeric] parsed 11 fields from strings ($ , % stripped) to numbers
+[list] mapped 1457 distinct list names -> 6 source families: ['Absentee Owner', 'Foreclosure', 'High Equity', 'Other/Unmapped', 'Probate', 'Tax Delinquent']
+[funnel] derived stage flags; conversion (Sold) = 5.1% of leads
+[missing] % missing after parse (left as-is, documented in dictionary):
+          assignment_fee        94.8%
+          total_taxes           61.8%
+          investor_ai_score     60.8%
+          year_built            60.4%
+          sqft                  59.8%
+          last_sale_price       59.7%
+          bedrooms              59.6%
+          bathrooms             59.6%
+          equity_pct            59.2%
+          estimated_value       59.0%
+          phones_on_file         0.0%
+
+Wrote data/synthetic_leads_clean.csv: 2000 rows x 25 cols
